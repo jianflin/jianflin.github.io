@@ -51,8 +51,8 @@ nav a:hover { color: var(--ink); text-decoration: underline; }
 .intro-star { color: var(--blue); font-size: 36px; font-weight: 400; line-height: 1; }
 .intro-copy { display: grid; gap: 12px; }
 .intro { max-width: 820px; margin: 0; font-size: clamp(17px, 1.6vw, 21px); font-weight: 400; line-height: 1.7; }
-.intro a { color: #b52b2e; text-decoration: underline; text-decoration-color: #b52b2e; }
-.intro a:hover { text-decoration-color: #b52b2e; }
+.intro a { color: #4a78a8; text-decoration: underline; text-decoration-color: #4a78a8; }
+.intro a:hover { text-decoration-color: #4a78a8; }
 .affiliation { max-width: 760px; padding: 24px 0 0; border-top: 1px solid var(--line); }
 .affiliation > span { color: var(--ink); font-size: 12.1px; }
 .affiliation strong { display: block; margin: 12px 0 18px; font-size: 25px; font-weight: 700; line-height: 1.25; }
